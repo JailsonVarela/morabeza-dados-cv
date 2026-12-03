@@ -20,13 +20,28 @@ pip install -e ".[dev]"
 pytest -v
 ```
 
-<!--## Obter os ficheiros de uma sessão nova
-
+<!--
 No início de cada sessão (a partir da Sessão 2), no terminal:
 
 ```bash
 bash obter_sessao.sh 2      # troca 2 pelo número da sessão
 ```-->
+
+## Obter os ficheiros de uma sessão nova
+
+```bash
+python -m zipfile -e ficheiro.zip .
+rm ficheiro.zip
+pip install -e ".[dev,dados]"
+```
+
+## Colaborar em equipa
+
+```bash
+git switch -c melhora-readme ### criar uma branch nova e passar para ela
+git branch      ### Ver em que branch estas
+git switch main     ### voltar ao main
+```
 
 ## Correr o resumo de vendas
 
