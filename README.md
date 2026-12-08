@@ -32,7 +32,7 @@ bash obter_sessao.sh 2      # troca 2 pelo número da sessão
 ```bash
 python -m zipfile -e ficheiro.zip .
 rm ficheiro.zip
-pip install -e ".[dev,dados]"
+pip install -e ".[*]"
 ```
 
 ## Colaborar em equipa
